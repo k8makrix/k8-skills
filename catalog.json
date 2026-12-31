@@ -3,7 +3,7 @@
   "repository": "https://github.com/k8makrix/k8-skills",
   "license": "MIT",
   "generated": "2026-12-31",
-  "count": 105,
+  "count": 106,
   "evidenceLevels": [
     "compared",
     "reviewed",
@@ -1534,6 +1534,32 @@
       "evidence": "not-run",
       "evidenceNote": "Not run. There is no recorded run on real work yet.",
       "path": "skills/moscow/SKILL.md"
+    },
+    {
+      "name": "objective-kr-coach",
+      "title": "Objective Kr Coach",
+      "description": "Coach a team to one objective and 3-5 measurable KRs, prepare a quarterly OKR workshop with three options, or design an L1-L4 cascade from strategy to squad KRs.",
+      "useWhen": "Use when setting or fixing OKRs for one team, a workshop or a whole org.",
+      "triggers": [
+        "OKRs",
+        "key results",
+        "OKR workshop",
+        "set team OKRs",
+        "OKR cascade",
+        "OKRs don't connect",
+        "align team OKRs to strategy"
+      ],
+      "group": "Product",
+      "tags": [
+        "product-management",
+        "okrs",
+        "planning"
+      ],
+      "status": "stable",
+      "updated": "2026-12-25",
+      "evidence": "not-run",
+      "evidenceNote": "Not run. There is no recorded run on real work yet.",
+      "path": "skills/objective-kr-coach/SKILL.md"
     },
     {
       "name": "persona-board",

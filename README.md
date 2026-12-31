@@ -1,6 +1,6 @@
 # k8-skills
 
-105 agent skills for product, research, design, engineering and team work, written by [Kate Makrigiannis](https://k8mak.com/?utm_source=github&utm_medium=skills-repo&utm_campaign=k8-skills) from consulting practice. A skill is one text file that tells an AI agent how to do one job: what to ask you for, the steps, and how to check its own work.
+106 agent skills for product, research, design, engineering and team work, written by [Kate Makrigiannis](https://k8mak.com/?utm_source=github&utm_medium=skills-repo&utm_campaign=k8-skills) from consulting practice. A skill is one text file that tells an AI agent how to do one job: what to ask you for, the steps, and how to check its own work.
 
 Free, MIT licence, no account.
 
@@ -29,7 +29,7 @@ Problem: deals stall on security reviews. Success: five more deals won by June.
 | You want | Do this |
 |---|---|
 | No Node | Download this repo, then run `./install.sh rice-score` (Claude Code) or `./install.sh --agent codex rice-score` (Codex, Copilot) |
-| All 105 at once | `./install.sh --all`. It never overwrites a skill you already have unless you add `--force` |
+| All 106 at once | `./install.sh --all`. It never overwrites a skill you already have unless you add `--force` |
 | See what is here | `./install.sh --list`, or the tables below |
 | Another agent | Copy `skills/<name>/` into the folder your agent reads |
 | An agent to choose for you | Point it at [`llms.txt`](llms.txt) or [`catalog.json`](catalog.json) |
@@ -49,7 +49,7 @@ Problem: deals stall on security reviews. Success: five more deals won by June.
 
 Every skill says so in its Examples section, and the tables below repeat it.
 
-Run more than once: 6 · Run once: 3 · Not run: 96
+Run more than once: 6 · Run once: 3 · Not run: 97
 
 - **Compared:** run with and without the skill on the same task, judged by someone who did not write it.
 - **Reviewed:** a real run that a second person checked.
@@ -60,7 +60,7 @@ Most say "Not run" today. If you use one on real work, [tell Kate how it went](h
 
 ## Every skill
 
-<details><summary><b>Product</b> (14)</summary>
+<details><summary><b>Product</b> (15)</summary>
 
 | Skill | What it does | Evidence |
 |---|---|---|
@@ -75,6 +75,7 @@ Most say "Not run" today. If you use one on real work, [tell Kate how it went](h
 | [`experimentation-launch`](skills/experimentation-launch/SKILL.md) | Stand up an experimentation practice from zero by chaining a maturity assessment, an operating model, a first experiment and an A/B test plan. | Not run |
 | [`experimentation-operating-model`](skills/experimentation-operating-model/SKILL.md) | Design how experimentation works at an organization: team structure, the operating model quadrant, an 8-stage experiment pipeline and a flywheel investment plan. | Not run |
 | [`moscow`](skills/moscow/SKILL.md) | Sort features, requirements or stories into Must Have, Should Have, Could Have and Won't Have for one release, with a reason for each, a capacity check and a scope summary to share. | Not run |
+| [`objective-kr-coach`](skills/objective-kr-coach/SKILL.md) | Coach a team to one objective and 3-5 measurable KRs, prepare a quarterly OKR workshop with three options, or design an L1-L4 cascade from strategy to squad KRs. | Not run |
 | [`rice-score`](skills/rice-score/SKILL.md) | Rank features, initiatives or backlog items with RICE (Reach, Impact, Confidence, Effort) in a table that shows the math and the reason behind every score. | Run more than once |
 | [`sprint-report`](skills/sprint-report/SKILL.md) | Generate a one-page iteration report for stakeholders: what shipped, what carried over and why, what you learned, what's next and what you need, from your tracker and notes or from git commits and merged PRs. | Not run |
 | [`statistical-test-selector`](skills/statistical-test-selector/SKILL.md) | Choose the right statistical test, check its assumptions, size the sample and interpret results correctly. | Not run |

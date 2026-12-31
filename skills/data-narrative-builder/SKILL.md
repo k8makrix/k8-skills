@@ -19,7 +19,7 @@ tags: [data, storytelling, communication]
 
 Use this when you have data (dashboards, OKR scores, velocity charts, adoption metrics, survey results) and you need to turn it into a story that helps leaders make decisions. You walk away with a narrative, not a chart: here's what the numbers mean, here's the trend that matters, and here's what to do about it.
 
-> **Related skills:** Pairs with [`/metrics-dashboard`](https://k8mak.com/skills/metrics-dashboard/?utm_source=github&utm_medium=skills-repo&utm_campaign=k8-skills) for dashboard design. Feeds `/exec-briefing` for leadership communication. Uses [`/objective-kr-coach`](https://k8mak.com/skills/objective-kr-coach/?utm_source=github&utm_medium=skills-repo&utm_campaign=k8-skills) (cascade mode) when the metrics connect to enterprise OKRs.
+> **Related skills:** Pairs with [`/metrics-dashboard`](https://k8mak.com/skills/metrics-dashboard/?utm_source=github&utm_medium=skills-repo&utm_campaign=k8-skills) for dashboard design. Feeds `/exec-briefing` for leadership communication. Uses [`/objective-kr-coach`](../objective-kr-coach/SKILL.md) (cascade mode) when the metrics connect to enterprise OKRs.
 
 ## You provide
 
@@ -126,7 +126,7 @@ Before handing it over, check:
 
 - Designing the dashboard the numbers come from: use [`/metrics-dashboard`](https://k8mak.com/skills/metrics-dashboard/?utm_source=github&utm_medium=skills-repo&utm_campaign=k8-skills).
 - The full leadership briefing around the narrative: use `/exec-briefing`.
-- Connecting metrics to enterprise OKRs: use [`/objective-kr-coach`](https://k8mak.com/skills/objective-kr-coach/?utm_source=github&utm_medium=skills-repo&utm_campaign=k8-skills) (cascade mode).
+- Connecting metrics to enterprise OKRs: use [`/objective-kr-coach`](../objective-kr-coach/SKILL.md) (cascade mode).
 - Designing the chart itself in depth: use `/data-visualization-design`.
 
 ## Examples
