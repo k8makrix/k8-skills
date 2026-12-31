@@ -4,7 +4,7 @@ Generated on 2026-12-31 from the private `k8makrix/k8`. Nothing here is edited b
 
 | Path | What it holds |
 |---|---|
-| `skills/<name>/SKILL.md` | One skill per folder, 105 in all, some with `reference/` or `examples/` files |
+| `skills/<name>/SKILL.md` | One skill per folder, 106 in all, some with `reference/` or `examples/` files |
 | `catalog.json` | Every skill with its triggers, group, status, last change and evidence level |
 | `llms.txt` | The same list in the llms.txt format, with links to the raw files |
 | `install.sh` | Installer for people without Node |

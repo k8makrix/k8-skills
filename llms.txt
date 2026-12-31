@@ -1,6 +1,6 @@
 # k8-skills
 
-> 105 agent skills for product, research, design, engineering and team work, by Kate Makrigiannis. Each one is a SKILL.md file: load the one that matches the task and follow it. MIT licence.
+> 106 agent skills for product, research, design, engineering and team work, by Kate Makrigiannis. Each one is a SKILL.md file: load the one that matches the task and follow it. MIT licence.
 
 Machine-readable index with triggers and evidence levels: https://raw.githubusercontent.com/k8makrix/k8-skills/main/catalog.json
 
@@ -17,6 +17,7 @@ Machine-readable index with triggers and evidence levels: https://raw.githubuser
 - [experimentation-launch](https://raw.githubusercontent.com/k8makrix/k8-skills/main/skills/experimentation-launch/SKILL.md): Stand up an experimentation practice from zero by chaining a maturity assessment, an operating model, a first experiment and an A/B test plan.
 - [experimentation-operating-model](https://raw.githubusercontent.com/k8makrix/k8-skills/main/skills/experimentation-operating-model/SKILL.md): Design how experimentation works at an organization: team structure, the operating model quadrant, an 8-stage experiment pipeline and a flywheel investment plan.
 - [moscow](https://raw.githubusercontent.com/k8makrix/k8-skills/main/skills/moscow/SKILL.md): Sort features, requirements or stories into Must Have, Should Have, Could Have and Won't Have for one release, with a reason for each, a capacity check and a scope summary to share.
+- [objective-kr-coach](https://raw.githubusercontent.com/k8makrix/k8-skills/main/skills/objective-kr-coach/SKILL.md): Coach a team to one objective and 3-5 measurable KRs, prepare a quarterly OKR workshop with three options, or design an L1-L4 cascade from strategy to squad KRs.
 - [rice-score](https://raw.githubusercontent.com/k8makrix/k8-skills/main/skills/rice-score/SKILL.md): Rank features, initiatives or backlog items with RICE (Reach, Impact, Confidence, Effort) in a table that shows the math and the reason behind every score.
 - [sprint-report](https://raw.githubusercontent.com/k8makrix/k8-skills/main/skills/sprint-report/SKILL.md): Generate a one-page iteration report for stakeholders: what shipped, what carried over and why, what you learned, what's next and what you need, from your tracker and notes or from git commits and merged PRs.
 - [statistical-test-selector](https://raw.githubusercontent.com/k8makrix/k8-skills/main/skills/statistical-test-selector/SKILL.md): Choose the right statistical test, check its assumptions, size the sample and interpret results correctly.

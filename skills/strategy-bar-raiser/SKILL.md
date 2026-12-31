@@ -20,7 +20,7 @@ tags: [strategy, quality, review]
 
 Use this when you've completed a round of strategy work (personas, market research, competitive analysis, metrics, OKRs, feature ideation) and want a structured quality gate before moving to prioritization or delivery. Also use it at the end of a round of strategy work, to check that the documents agree with each other before the full package ships. You walk away with a one-word verdict, tables of challenged assumptions, benchmark gaps and coherence issues, and recommendations you can approve, modify or reject one by one.
 
-> **Related skills:** Typically follows [`/opportunity-solution-tree`](https://k8mak.com/skills/opportunity-solution-tree/?utm_source=github&utm_medium=skills-repo&utm_campaign=k8-skills) or [`/objective-kr-coach`](https://k8mak.com/skills/objective-kr-coach/?utm_source=github&utm_medium=skills-repo&utm_campaign=k8-skills) (workshop mode). Feeds into [`/rice-score`](../rice-score/SKILL.md) for prioritization. Borrows challenge patterns from [`/bias-spotter`](../bias-spotter/SKILL.md) and [`/pre-mortem`](https://k8mak.com/skills/pre-mortem/?utm_source=github&utm_medium=skills-repo&utm_campaign=k8-skills).
+> **Related skills:** Typically follows [`/opportunity-solution-tree`](https://k8mak.com/skills/opportunity-solution-tree/?utm_source=github&utm_medium=skills-repo&utm_campaign=k8-skills) or [`/objective-kr-coach`](../objective-kr-coach/SKILL.md) (workshop mode). Feeds into [`/rice-score`](../rice-score/SKILL.md) for prioritization. Borrows challenge patterns from [`/bias-spotter`](../bias-spotter/SKILL.md) and [`/pre-mortem`](https://k8mak.com/skills/pre-mortem/?utm_source=github&utm_medium=skills-repo&utm_campaign=k8-skills).
 
 ## You provide
 
