@@ -1,0 +1,11 @@
+Item,Reach (users/quarter),Impact (0.25-3),Confidence (%),Effort (person-months),RICE Score,Personas Affected,Notes
+Example: Medication reminders,2400,2,80%,0.5,7680,End User,"Based on opt-in data from beta launch"
+Example: Dark mode,500,0.5,50%,1,125,End User,"Cosmetic; no outcome link"
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,

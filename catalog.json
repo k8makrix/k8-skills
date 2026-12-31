@@ -1,0 +1,2470 @@
+{
+  "name": "k8-skills",
+  "repository": "https://github.com/k8makrix/k8-skills",
+  "license": "MIT",
+  "generated": "2026-12-31",
+  "count": 105,
+  "evidenceLevels": [
+    "compared",
+    "reviewed",
+    "run-more-than-once",
+    "run-once",
+    "not-run"
+  ],
+  "skills": [
+    {
+      "name": "2x2-prioritize",
+      "title": "2x2 Prioritize",
+      "description": "Sort features, tasks or ideas onto a 2x2 matrix on the axis pair you pick (impact and effort, impact and feasibility, importance and urgency, or others), with a reason for each placement, an action order and a kill list.",
+      "useWhen": "Use when there is more to do than capacity and the team needs a visual way to choose.",
+      "triggers": [
+        "2x2 matrix",
+        "effort vs impact",
+        "quick wins",
+        "big bets",
+        "Eisenhower matrix"
+      ],
+      "group": "Product",
+      "tags": [
+        "prioritization",
+        "product-management",
+        "frameworks"
+      ],
+      "status": "stable",
+      "updated": "2026-12-25",
+      "evidence": "not-run",
+      "evidenceNote": "Not run. There is no recorded run on real work yet.",
+      "path": "skills/2x2-prioritize/SKILL.md"
+    },
+    {
+      "name": "accessibility-ac-generate",
+      "title": "Accessibility Ac Generate",
+      "description": "Generate testable, WCAG-mapped accessibility acceptance criteria for a user story, each with a test method and optional Gherkin.",
+      "useWhen": "Use when you have a story for a user-facing feature and the team needs to know exactly what \"accessible\" means for it.",
+      "triggers": [
+        "accessibility acceptance criteria",
+        "a11y AC",
+        "WCAG criteria for this story",
+        "make this story accessible"
+      ],
+      "group": "Product",
+      "tags": [
+        "accessibility",
+        "engineering",
+        "acceptance-criteria"
+      ],
+      "status": "stable",
+      "updated": "2026-12-27",
+      "evidence": "not-run",
+      "evidenceNote": "Not run. There is no recorded run on real work yet.",
+      "path": "skills/accessibility-ac-generate/SKILL.md"
+    },
+    {
+      "name": "accessibility-maturity-assess",
+      "title": "Accessibility Maturity Assess",
+      "description": "Score an organization's accessibility maturity across five dimensions and write a 90-day action plan.",
+      "useWhen": "Use when you need to know where a team stands on accessibility and what to fix first, before or alongside a product audit.",
+      "triggers": [
+        "accessibility maturity",
+        "a11y maturity",
+        "how accessible is our team",
+        "accessibility scorecard"
+      ],
+      "group": "Assessments",
+      "tags": [
+        "accessibility",
+        "assessment",
+        "maturity"
+      ],
+      "status": "stable",
+      "updated": "2026-10-18",
+      "evidence": "not-run",
+      "evidenceNote": "Not run. There is no recorded run on real work yet.",
+      "path": "skills/accessibility-maturity-assess/SKILL.md"
+    },
+    {
+      "name": "accessibility-remediation-plan",
+      "title": "Accessibility Remediation Plan",
+      "description": "Turn accessibility audit findings into a prioritized, effort-sized remediation backlog with a sprint roadmap.",
+      "useWhen": "Use when you know what is broken and need a staffable plan for fixing it.",
+      "triggers": [
+        "accessibility remediation",
+        "a11y backlog",
+        "fix audit findings",
+        "remediation plan",
+        "WCAG fixes"
+      ],
+      "group": "Product",
+      "tags": [
+        "accessibility",
+        "remediation",
+        "planning"
+      ],
+      "status": "stable",
+      "updated": "2026-10-18",
+      "evidence": "not-run",
+      "evidenceNote": "Not run. There is no recorded run on real work yet.",
+      "path": "skills/accessibility-remediation-plan/SKILL.md"
+    },
+    {
+      "name": "accessibility-statement-draft",
+      "title": "Accessibility Statement Draft",
+      "description": "Draft a public accessibility conformance statement with known limitations, testing methodology, a feedback channel and a remediation timeline.",
+      "useWhen": "Use when a product or website needs a public accessibility statement for the EAA, enterprise buyers or ADA good faith.",
+      "triggers": [
+        "accessibility statement",
+        "conformance statement",
+        "a11y statement",
+        "EAA statement"
+      ],
+      "group": "Teams and tools",
+      "tags": [
+        "accessibility",
+        "compliance",
+        "documentation"
+      ],
+      "status": "stable",
+      "updated": "2026-10-18",
+      "evidence": "not-run",
+      "evidenceNote": "Not run. There is no recorded run on real work yet.",
+      "path": "skills/accessibility-statement-draft/SKILL.md"
+    },
+    {
+      "name": "accessibility-test-plan",
+      "title": "Accessibility Test Plan",
+      "description": "Write an accessibility test plan with Gherkin scenarios for screen readers, keyboard and voice control, split into automated and manual checks by WCAG level.",
+      "useWhen": "Use when a product needs accessibility verification beyond automated scanning.",
+      "triggers": [
+        "accessibility test plan",
+        "a11y testing",
+        "screen reader tests",
+        "assistive technology scenarios",
+        "keyboard testing"
+      ],
+      "group": "Engineering and quality",
+      "tags": [
+        "accessibility",
+        "testing",
+        "assistive-technology"
+      ],
+      "status": "experimental",
+      "updated": "2026-10-18",
+      "evidence": "not-run",
+      "evidenceNote": "Not run. There is no recorded run on real work yet.",
+      "path": "skills/accessibility-test-plan/SKILL.md"
+    },
+    {
+      "name": "action-tracker",
+      "title": "Action Tracker",
+      "description": "Track, reconcile and surface overdue commitments across workstreams, with draft nudges for the ones slipping.",
+      "useWhen": "Use when promises made in meetings, Slack and email are outpacing anyone's memory of them.",
+      "triggers": [
+        "action tracker",
+        "commitment tracking",
+        "overdue items",
+        "nudge list",
+        "who owes what"
+      ],
+      "group": "Teams and tools",
+      "tags": [
+        "project-management",
+        "tracking",
+        "accountability"
+      ],
+      "status": "experimental",
+      "updated": "2026-12-27",
+      "evidence": "not-run",
+      "evidenceNote": "Not run. There is no recorded run on real work yet.",
+      "path": "skills/action-tracker/SKILL.md"
+    },
+    {
+      "name": "adoption-resistance-playbook",
+      "title": "Adoption Resistance Playbook",
+      "description": "Turn a diagnosis of resistance to a change into a phased intervention plan for each stakeholder group, with a champion network, tripwires and a sponsor briefing.",
+      "useWhen": "Use when you know which groups are resisting a change and need concrete steps to move them to adoption.",
+      "triggers": [
+        "people won't adopt this",
+        "the team is resisting the change",
+        "how do I get buy-in",
+        "change resistance plan"
+      ],
+      "group": "Teams and tools",
+      "tags": [
+        "product-management",
+        "change-management",
+        "adoption"
+      ],
+      "status": "stable",
+      "updated": "2026-12-25",
+      "evidence": "not-run",
+      "evidenceNote": "Not run. There is no recorded run on real work yet.",
+      "path": "skills/adoption-resistance-playbook/SKILL.md"
+    },
+    {
+      "name": "adr-generate",
+      "title": "Adr Generate",
+      "description": "Document an architecture decision as an Architecture Decision Record: context, decision drivers, alternatives, trade-offs, consequences, follow-up actions and revisit triggers.",
+      "useWhen": "Use when a team has made, or must make, an architecture decision and wants it durable and findable.",
+      "triggers": [
+        "ADR",
+        "architecture decision record",
+        "decision log",
+        "technical decision",
+        "alternatives analysis"
+      ],
+      "group": "Engineering and quality",
+      "tags": [
+        "architecture",
+        "documentation",
+        "engineering"
+      ],
+      "status": "experimental",
+      "updated": "2026-12-24",
+      "evidence": "not-run",
+      "evidenceNote": "Not run. There is no recorded run on real work yet.",
+      "path": "skills/adr-generate/SKILL.md"
+    },
+    {
+      "name": "ai-governance-framework",
+      "title": "Ai Governance Framework",
+      "description": "Draft an organization-wide AI governance framework: risk tiers, an acceptable use policy, data handling rules, vendor evaluation criteria, a governance structure and a rollout plan.",
+      "useWhen": "Use when a company needs written rules for how staff may use AI tools.",
+      "triggers": [
+        "AI policy",
+        "AI governance",
+        "acceptable use policy for AI",
+        "which AI tools can staff use"
+      ],
+      "group": "AI",
+      "tags": [
+        "ai",
+        "governance",
+        "policy"
+      ],
+      "status": "stable",
+      "updated": "2026-12-27",
+      "evidence": "not-run",
+      "evidenceNote": "Not run. There is no recorded run on real work yet.",
+      "path": "skills/ai-governance-framework/SKILL.md"
+    },
+    {
+      "name": "ai-test-gen",
+      "title": "Ai Test Gen",
+      "description": "Generate test cases with AI from Gherkin acceptance criteria, existing code, or both, with a review annotation on every test.",
+      "useWhen": "Use when a team wants agent-generated tests under the TDD++ workflow, e2e first, ready for human review.",
+      "triggers": [
+        "generate tests with AI",
+        "AI test generation",
+        "tests from acceptance criteria",
+        "TDD++"
+      ],
+      "group": "Engineering and quality",
+      "tags": [
+        "testing",
+        "ai",
+        "engineering"
+      ],
+      "status": "experimental",
+      "updated": "2026-10-19",
+      "evidence": "not-run",
+      "evidenceNote": "Not run. There is no recorded run on real work yet.",
+      "path": "skills/ai-test-gen/SKILL.md"
+    },
+    {
+      "name": "ai-workflow-redesign",
+      "title": "Ai Workflow Redesign",
+      "description": "Redesign one workflow around AI: map the current steps, classify each for AI potential, and produce the new workflow, a human-AI operating model, an impact estimate and a phased transition plan.",
+      "useWhen": "Use when a team is adopting AI tools and needs to rethink how the work gets done.",
+      "triggers": [
+        "redesign this workflow for AI",
+        "where should AI fit in our process",
+        "which steps can AI take over"
+      ],
+      "group": "AI",
+      "tags": [
+        "ai",
+        "workflow",
+        "process-improvement"
+      ],
+      "status": "stable",
+      "updated": "2026-12-25",
+      "evidence": "run-once",
+      "evidenceNote": "Run once (2026-12-25, solo agent run, no human reviewer yet) on the workflow for reviewing skills before public release.",
+      "path": "skills/ai-workflow-redesign/SKILL.md"
+    },
+    {
+      "name": "api-test-plan",
+      "title": "Api Test Plan",
+      "description": "Design Gherkin test scenarios for every endpoint of a REST, GraphQL or gRPC API: success, error, auth, pagination and rate limiting, each with a test level.",
+      "useWhen": "Use when an API needs a structured test plan that PMs can review and engineers can implement.",
+      "triggers": [
+        "API test plan",
+        "test scenarios for this API",
+        "endpoint test coverage",
+        "API Gherkin"
+      ],
+      "group": "Engineering and quality",
+      "tags": [
+        "testing",
+        "api",
+        "engineering"
+      ],
+      "status": "experimental",
+      "updated": "2026-10-19",
+      "evidence": "not-run",
+      "evidenceNote": "Not run. There is no recorded run on real work yet.",
+      "path": "skills/api-test-plan/SKILL.md"
+    },
+    {
+      "name": "beta-to-ga-plan",
+      "title": "Beta To Ga Plan",
+      "description": "Plan the move from beta to general availability: a readiness verdict against the beta success criteria, a migration path, a deprecation and communication plan, and a launch readiness checklist.",
+      "useWhen": "Use when a feature is in beta and needs a path to GA, or you must judge whether the beta is ready.",
+      "triggers": [
+        "beta to GA",
+        "is the beta ready to launch",
+        "GA launch plan",
+        "move beta users to GA"
+      ],
+      "group": "Product",
+      "tags": [
+        "product-management",
+        "launch",
+        "planning"
+      ],
+      "status": "stable",
+      "updated": "2026-12-25",
+      "evidence": "run-once",
+      "evidenceNote": "Run once (2026-12-25, solo agent run, no human reviewer yet) on taking the k8-product-toolkit plugin from a built 0.1 to a directory listing: [`examples/2026-12-25-k8-plugin.md`](examples/2026-12-25-k8-plugin.md). The verdict was \"needs another beta cycle\". That run had no beta users and no data to migrate, so the skill is still untested on the case it was written for.",
+      "path": "skills/beta-to-ga-plan/SKILL.md"
+    },
+    {
+      "name": "bias-spotter",
+      "title": "Bias Spotter",
+      "description": "Name the cognitive biases likely shaping a product decision, ranked by risk, with debiasing questions, alternative framings and process changes.",
+      "useWhen": "Use when you are about to commit to a decision, prioritization or recommendation and want it stress-tested first.",
+      "triggers": [
+        "check this decision for bias",
+        "are we fooling ourselves",
+        "stress-test this decision",
+        "play devil's advocate"
+      ],
+      "group": "Assessments",
+      "tags": [
+        "facilitation",
+        "cognitive-bias",
+        "decision-making"
+      ],
+      "status": "stable",
+      "updated": "2026-12-25",
+      "evidence": "run-once",
+      "evidenceNote": "Run once (2026-03-19). Limit: one run, checked by its author; its record was not kept.",
+      "path": "skills/bias-spotter/SKILL.md"
+    },
+    {
+      "name": "board-prep",
+      "title": "Board Prep",
+      "description": "Prepare board meeting or investor update materials: a board packet outline, anticipated questions with prepared answers, a verbal prep guide and a post-meeting follow-up.",
+      "useWhen": "Use when a board meeting, investor update or advisory board session is approaching.",
+      "triggers": [
+        "board prep",
+        "board meeting",
+        "investor update",
+        "board packet",
+        "governance"
+      ],
+      "group": "Product",
+      "tags": [
+        "product-management",
+        "stakeholders",
+        "communication"
+      ],
+      "status": "experimental",
+      "updated": "2026-12-24",
+      "evidence": "not-run",
+      "evidenceNote": "Not run. There is no recorded run on real work yet.",
+      "path": "skills/board-prep/SKILL.md"
+    },
+    {
+      "name": "boris-model",
+      "title": "Boris Model",
+      "description": "Translate Event Storming outputs into a Boris model: services, the sync and async interactions between them, traced flows, patterns and API candidates.",
+      "useWhen": "Use when you have domain events, bounded contexts and thin slices and need a notional architecture.",
+      "triggers": [
+        "boris",
+        "service relationships",
+        "domain interactions",
+        "API contracts",
+        "model services from event storming"
+      ],
+      "group": "Engineering and quality",
+      "tags": [
+        "domain-modeling",
+        "architecture",
+        "engineering"
+      ],
+      "status": "experimental",
+      "updated": "2026-12-24",
+      "evidence": "not-run",
+      "evidenceNote": "Not run. There is no recorded run on real work yet.",
+      "path": "skills/boris-model/SKILL.md"
+    },
+    {
+      "name": "build-vs-buy",
+      "title": "Build Vs Buy",
+      "description": "Evaluate whether to build a capability in-house, buy a commercial product or adopt open source, with 3-year TCO, a weighted scored comparison and an honest recommendation.",
+      "useWhen": "Use when a team is choosing how to get a technology component.",
+      "triggers": [
+        "build vs buy",
+        "make or buy",
+        "TCO analysis",
+        "vendor vs custom",
+        "open source evaluation"
+      ],
+      "group": "Engineering and quality",
+      "tags": [
+        "strategy",
+        "decision-making",
+        "technology"
+      ],
+      "status": "experimental",
+      "updated": "2026-12-24",
+      "evidence": "not-run",
+      "evidenceNote": "Not run. There is no recorded run on real work yet.",
+      "path": "skills/build-vs-buy/SKILL.md"
+    },
+    {
+      "name": "card-sort-plan",
+      "title": "Card Sort Plan",
+      "description": "Plan a card sort from objectives to IA recommendations: sort type, card list, facilitation, analysis method and how results become a structure.",
+      "useWhen": "Use when you need to learn how users group and label content before deciding navigation or taxonomy.",
+      "triggers": [
+        "card sort",
+        "how should we organize the navigation",
+        "taxonomy",
+        "information architecture"
+      ],
+      "group": "Research and design",
+      "tags": [
+        "ux-research",
+        "information-architecture",
+        "methodology"
+      ],
+      "status": "stable",
+      "updated": "2026-12-25",
+      "evidence": "not-run",
+      "evidenceNote": "Not run with real people. Four plans were written for the author's own sites in October 2026, with simulated participants.",
+      "path": "skills/card-sort-plan/SKILL.md"
+    },
+    {
+      "name": "causal-inference-guide",
+      "title": "Causal Inference Guide",
+      "description": "Select and design a causal inference approach for a product question: method selection, assumptions audit, analysis plan and how to communicate the result.",
+      "useWhen": "Use when you need to know whether X caused Y and can't run a randomized experiment.",
+      "triggers": [
+        "causal inference",
+        "diff-in-diff",
+        "propensity score",
+        "regression discontinuity",
+        "observational study"
+      ],
+      "group": "Product",
+      "tags": [
+        "research",
+        "statistics",
+        "causal-inference"
+      ],
+      "status": "experimental",
+      "updated": "2026-12-24",
+      "evidence": "not-run",
+      "evidenceNote": "Not run. There is no recorded run on real work yet.",
+      "path": "skills/causal-inference-guide/SKILL.md"
+    },
+    {
+      "name": "change-readiness-assessment",
+      "title": "Change Readiness Assessment",
+      "description": "Score an organization's readiness for a specific change across five dimensions, map where resistance sits, name the critical blockers and recommend a path.",
+      "useWhen": "Use when an organization is about to attempt a big change (new operating model, tool migration, reorg) and you need to know what will block it.",
+      "triggers": [
+        "are we ready for this change",
+        "change readiness",
+        "will this rollout stick"
+      ],
+      "group": "Assessments",
+      "tags": [
+        "product-management",
+        "change-management",
+        "assessment"
+      ],
+      "status": "stable",
+      "updated": "2026-12-25",
+      "evidence": "not-run",
+      "evidenceNote": "Not run. There is no recorded run on real work yet.",
+      "path": "skills/change-readiness-assessment/SKILL.md"
+    },
+    {
+      "name": "code-review",
+      "title": "Code Review",
+      "description": "Review a code change and return a verdict, must-fix issues and suggestions tied to file and line, plus acceptance criteria and test coverage.",
+      "useWhen": "Use when you have a PR, diff or changed files and want a structured review before merging.",
+      "triggers": [
+        "review this PR",
+        "code review",
+        "review my diff",
+        "is this ready to merge",
+        "review standards for my team"
+      ],
+      "group": "Engineering and quality",
+      "tags": [
+        "code-review",
+        "engineering",
+        "quality"
+      ],
+      "status": "stable",
+      "updated": "2026-12-25",
+      "evidence": "not-run",
+      "evidenceNote": "Not run. There is no recorded run on real work yet.",
+      "path": "skills/code-review/SKILL.md"
+    },
+    {
+      "name": "community-engagement-playbook",
+      "title": "Community Engagement Playbook",
+      "description": "Design a community strategy with platform choice, member journey, engagement rituals, moderation, an ambassador program and health metrics.",
+      "useWhen": "Use when launching a community, reviving a stagnant one, or formalizing one that grew organically.",
+      "triggers": [
+        "community strategy",
+        "community building",
+        "engagement rituals",
+        "ambassador program"
+      ],
+      "group": "Teams and tools",
+      "tags": [
+        "community",
+        "engagement",
+        "playbook"
+      ],
+      "status": "stable",
+      "updated": "2026-12-25",
+      "evidence": "not-run",
+      "evidenceNote": "Not run. There is no recorded run on real work yet.",
+      "path": "skills/community-engagement-playbook/SKILL.md"
+    },
+    {
+      "name": "compliance-map",
+      "title": "Compliance Map",
+      "description": "Map security controls to compliance framework requirements, with a gap analysis, a readiness scorecard and an audit preparation timeline.",
+      "useWhen": "Use when preparing for an audit, assessing gaps or building a compliance program.",
+      "triggers": [
+        "compliance mapping",
+        "SOC 2",
+        "ISO 27001",
+        "GDPR",
+        "HIPAA",
+        "audit preparation",
+        "control gaps"
+      ],
+      "group": "Assessments",
+      "tags": [
+        "compliance",
+        "governance",
+        "risk"
+      ],
+      "status": "experimental",
+      "updated": "2026-12-24",
+      "evidence": "not-run",
+      "evidenceNote": "Not run. There is no recorded run on real work yet.",
+      "path": "skills/compliance-map/SKILL.md"
+    },
+    {
+      "name": "component-spec",
+      "title": "Component Spec",
+      "description": "Write a specification for one design system component: a README head, anatomy, variants, states, accessibility and usage guidelines.",
+      "useWhen": "Use when a new or existing UI component needs a spec that designers and engineers can build from consistently.",
+      "triggers": [
+        "component spec",
+        "spec this component",
+        "document this component",
+        "variants and states"
+      ],
+      "group": "Research and design",
+      "tags": [
+        "engineering",
+        "design-systems",
+        "documentation"
+      ],
+      "status": "stable",
+      "updated": "2026-12-25",
+      "evidence": "run-more-than-once",
+      "evidenceNote": "Run more than once (audits of two of the author's own sites, October 2026). Limit: no outside reader, and the skill was rewritten in December 2026, after these runs.",
+      "path": "skills/component-spec/SKILL.md"
+    },
+    {
+      "name": "confluence-summarize",
+      "title": "Confluence Summarize",
+      "description": "Summarize a Confluence page into key decisions, action items, open questions and facts vs. opinions, using the Confluence or Rovo MCP.",
+      "useWhen": "Use when you need to understand a long spec, decision page, meeting notes or RFC without reading all of it.",
+      "triggers": [
+        "Confluence summary",
+        "wiki summary",
+        "page digest",
+        "summarize this Confluence page"
+      ],
+      "group": "Teams and tools",
+      "tags": [
+        "tooling",
+        "confluence",
+        "documentation"
+      ],
+      "status": "experimental",
+      "updated": "2026-12-27",
+      "evidence": "not-run",
+      "evidenceNote": "Not run. There is no recorded run on real work yet.",
+      "path": "skills/confluence-summarize/SKILL.md"
+    },
+    {
+      "name": "data-governance-playbook",
+      "title": "Data Governance Playbook",
+      "description": "Build a practical data governance playbook (ownership, naming, lifecycle, quality, access and a rollout plan) for a team without data engineers to enforce it.",
+      "useWhen": "Use when data is scattered across tools and nobody knows who owns what.",
+      "triggers": [
+        "data governance",
+        "who owns this data",
+        "naming conventions for our data",
+        "data ownership model",
+        "retention rules"
+      ],
+      "group": "Product",
+      "tags": [
+        "data",
+        "governance",
+        "compliance"
+      ],
+      "status": "stable",
+      "updated": "2026-12-24",
+      "evidence": "not-run",
+      "evidenceNote": "Not run. There is no recorded run on real work yet.",
+      "path": "skills/data-governance-playbook/SKILL.md"
+    },
+    {
+      "name": "data-model-design",
+      "title": "Data Model Design",
+      "description": "Design entities, fields, relationships and admin configuration for a schema non-technical users can understand and extend.",
+      "useWhen": "Use when defining a core data model before building UI, or a configurable platform where admins create custom objects.",
+      "triggers": [
+        "data model",
+        "schema design",
+        "entity relationships",
+        "custom objects",
+        "admin-friendly schema"
+      ],
+      "group": "Engineering and quality",
+      "tags": [
+        "data",
+        "architecture",
+        "engineering"
+      ],
+      "status": "stable",
+      "updated": "2026-12-24",
+      "evidence": "not-run",
+      "evidenceNote": "Not run. There is no recorded run on real work yet.",
+      "path": "skills/data-model-design/SKILL.md"
+    },
+    {
+      "name": "data-narrative-builder",
+      "title": "Data Narrative Builder",
+      "description": "Turn raw metrics (dashboards, OKR scores, velocity, adoption, survey results) into a decision-ready narrative with a headline, evidence, trend and recommendation.",
+      "useWhen": "Use when leaders need to make a decision from data, not read a chart.",
+      "triggers": [
+        "turn this data into a story",
+        "data narrative",
+        "what do these numbers mean",
+        "metrics for leadership",
+        "data storytelling"
+      ],
+      "group": "Teams and tools",
+      "tags": [
+        "data",
+        "storytelling",
+        "communication"
+      ],
+      "status": "stable",
+      "updated": "2026-12-24",
+      "evidence": "not-run",
+      "evidenceNote": "Not run. There is no recorded run on real work yet.",
+      "path": "skills/data-narrative-builder/SKILL.md"
+    },
+    {
+      "name": "deal-qualification-framework",
+      "title": "Deal Qualification Framework",
+      "description": "Qualify a deal with MEDDPICC, BANT or a lightweight consulting framework, evidence-based scoring and a go/no-go recommendation.",
+      "useWhen": "Use when a discovery call is done and you must decide on proposal work, or when triaging which pipeline deals deserve attention.",
+      "triggers": [
+        "deal qualification",
+        "MEDDPICC",
+        "BANT",
+        "pipeline scoring",
+        "go no-go",
+        "sales qualification"
+      ],
+      "group": "Product",
+      "tags": [
+        "sales",
+        "qualification",
+        "frameworks"
+      ],
+      "status": "experimental",
+      "updated": "2026-12-25",
+      "evidence": "not-run",
+      "evidenceNote": "Not run. There is no recorded run on real work yet.",
+      "path": "skills/deal-qualification-framework/SKILL.md"
+    },
+    {
+      "name": "debug-assist",
+      "title": "Debug Assist",
+      "description": "Work a bug from symptom to verified fix: ranked hypotheses, the cheapest test for each, the root cause, a fix with a test, and a call on whether it signals something larger.",
+      "useWhen": "Use when you are stuck on a bug, a failing test or an AI agent that returns wrong output without an error.",
+      "triggers": [
+        "help me debug this",
+        "why is this failing",
+        "works on my machine",
+        "find the root cause"
+      ],
+      "group": "Engineering and quality",
+      "tags": [
+        "debugging",
+        "engineering"
+      ],
+      "status": "stable",
+      "updated": "2026-12-25",
+      "evidence": "not-run",
+      "evidenceNote": "Not run. There is no recorded run on real work yet.",
+      "path": "skills/debug-assist/SKILL.md"
+    },
+    {
+      "name": "delivery-diagnose",
+      "title": "Delivery Diagnose",
+      "description": "Run a structured delivery diagnostic: velocity analysis, ranked root-cause hypotheses, what was ruled out, and targeted interventions with success signals.",
+      "useWhen": "Use when a team feels stuck, velocity is declining or delivery is off.",
+      "triggers": [
+        "delivery issues",
+        "why are we stuck",
+        "iteration failures",
+        "velocity is declining"
+      ],
+      "group": "Assessments",
+      "tags": [
+        "delivery",
+        "assessment",
+        "diagnostics"
+      ],
+      "status": "stable",
+      "updated": "2026-12-24",
+      "evidence": "not-run",
+      "evidenceNote": "Not run. There is no recorded run on real work yet.",
+      "path": "skills/delivery-diagnose/SKILL.md"
+    },
+    {
+      "name": "design-critique",
+      "title": "Design Critique",
+      "description": "Plan and run a structured design critique: roles, ground rules, time-boxed rounds, an async option and a synthesis with owned action items.",
+      "useWhen": "Use when a team needs to review a design together and you want useful feedback, not a free-for-all of opinions.",
+      "triggers": [
+        "design critique",
+        "design crit",
+        "feedback session on this design",
+        "review this design with the team"
+      ],
+      "group": "Research and design",
+      "tags": [
+        "design",
+        "feedback",
+        "facilitation"
+      ],
+      "status": "stable",
+      "updated": "2026-12-25",
+      "evidence": "not-run",
+      "evidenceNote": "Not run. There is no recorded run on real work yet.",
+      "path": "skills/design-critique/SKILL.md"
+    },
+    {
+      "name": "design-handoff",
+      "title": "Design Handoff",
+      "description": "Write annotated design handoff documentation for engineering: component inventory, behavior specs, responsive rules, accessibility requirements and copy specs.",
+      "useWhen": "Use when a design is approved and engineers need specs precise enough to build from.",
+      "triggers": [
+        "design handoff",
+        "dev handoff",
+        "design specs for engineering",
+        "redlines"
+      ],
+      "group": "Research and design",
+      "tags": [
+        "design",
+        "engineering",
+        "handoff"
+      ],
+      "status": "stable",
+      "updated": "2026-12-25",
+      "evidence": "not-run",
+      "evidenceNote": "Not run. There is no recorded run on real work yet.",
+      "path": "skills/design-handoff/SKILL.md"
+    },
+    {
+      "name": "diary-study-plan",
+      "title": "Diary Study Plan",
+      "description": "Plan a diary study from objectives to analysis framework: study parameters, prompts, check-in cadence, participant guide and analysis phases.",
+      "useWhen": "Use when you need to understand behavior, routines or adoption that unfold over days or weeks, in context.",
+      "triggers": [
+        "diary study",
+        "longitudinal research",
+        "how do people use it over time",
+        "experience sampling"
+      ],
+      "group": "Research and design",
+      "tags": [
+        "ux-research",
+        "longitudinal",
+        "methodology"
+      ],
+      "status": "stable",
+      "updated": "2026-12-25",
+      "evidence": "not-run",
+      "evidenceNote": "Not run. There is no recorded run on real work yet.",
+      "path": "skills/diary-study-plan/SKILL.md"
+    },
+    {
+      "name": "doc-maintain",
+      "title": "Doc Maintain",
+      "description": "Find the docs and comments a code change affects and propose exact, in-style updates for approval.",
+      "useWhen": "Use when you've made a code change (feature, refactor, bug fix, API change) and the README, API docs, comments or changelog need to stay in sync.",
+      "triggers": [
+        "update docs",
+        "maintain comments",
+        "documentation sync",
+        "docs for this change"
+      ],
+      "group": "Engineering and quality",
+      "tags": [
+        "documentation",
+        "maintenance",
+        "knowledge"
+      ],
+      "status": "stable",
+      "updated": "2026-12-24",
+      "evidence": "not-run",
+      "evidenceNote": "Not run. There is no recorded run on real work yet.",
+      "path": "skills/doc-maintain/SKILL.md"
+    },
+    {
+      "name": "docs-dependency-analyzer",
+      "title": "Docs Dependency Analyzer",
+      "description": "Analyze a docs-as-product system for structural integrity: broken references, orphans, missing cross-links, index drift, terminology and duplication.",
+      "useWhen": "Use when you maintain an interconnected doc set, such as a skill library or knowledge base, and need to find structural problems before users do.",
+      "triggers": [
+        "check docs links",
+        "orphaned docs",
+        "docs dependency graph",
+        "skill index out of sync"
+      ],
+      "group": "Teams and tools",
+      "tags": [
+        "documentation",
+        "analysis",
+        "dependencies"
+      ],
+      "status": "experimental",
+      "updated": "2026-12-24",
+      "evidence": "not-run",
+      "evidenceNote": "Not run. There is no recorded run on real work yet.",
+      "path": "skills/docs-dependency-analyzer/SKILL.md"
+    },
+    {
+      "name": "dx-assessment",
+      "title": "Dx Assessment",
+      "description": "Assess developer experience across six dimensions (local dev, CI/CD, code review, knowledge access, on-call, cognitive load) and rank the friction worth fixing.",
+      "useWhen": "Use when engineering leadership wants to know what slows developers down and where to invest.",
+      "triggers": [
+        "developer experience",
+        "DX",
+        "engineering productivity",
+        "tooling friction",
+        "bus factor"
+      ],
+      "group": "Engineering and quality",
+      "tags": [
+        "engineering",
+        "developer-experience",
+        "assessment"
+      ],
+      "status": "experimental",
+      "updated": "2026-12-24",
+      "evidence": "not-run",
+      "evidenceNote": "Not run. There is no recorded run on real work yet.",
+      "path": "skills/dx-assessment/SKILL.md"
+    },
+    {
+      "name": "e2e-test-gen",
+      "title": "E2e Test Gen",
+      "description": "Generate failing Playwright e2e tests from Gherkin acceptance criteria before implementation begins.",
+      "useWhen": "Use when a story has Gherkin AC and you want tests that verify what the user sees, so agents can implement code to make them pass.",
+      "triggers": [
+        "e2e tests from AC",
+        "Playwright tests",
+        "failing e2e tests",
+        "red phase e2e",
+        "Gherkin to Playwright"
+      ],
+      "group": "Engineering and quality",
+      "tags": [
+        "testing",
+        "automation",
+        "engineering"
+      ],
+      "status": "experimental",
+      "updated": "2026-12-24",
+      "evidence": "not-run",
+      "evidenceNote": "Not run. There is no recorded run on real work yet.",
+      "path": "skills/e2e-test-gen/SKILL.md"
+    },
+    {
+      "name": "edge-case-hunt",
+      "title": "Edge Case Hunt",
+      "description": "Systematically find a feature's edge cases through five lenses (user context, data, timing, permissions, integrations) and write them as prioritized Gherkin scenarios.",
+      "useWhen": "Use when a story's happy path is clear and you want to stress-test it from real personas in real contexts.",
+      "triggers": [
+        "edge cases",
+        "what could go wrong",
+        "stress-test this story",
+        "edge case scenarios",
+        "unhappy paths"
+      ],
+      "group": "Engineering and quality",
+      "tags": [
+        "testing",
+        "quality",
+        "engineering"
+      ],
+      "status": "experimental",
+      "updated": "2026-12-24",
+      "evidence": "not-run",
+      "evidenceNote": "Not run. There is no recorded run on real work yet.",
+      "path": "skills/edge-case-hunt/SKILL.md"
+    },
+    {
+      "name": "email-ab-test-designer",
+      "title": "Email Ab Test Designer",
+      "description": "Design a statistically rigorous email A/B test: hypothesis, isolated variants, sample size with the math shown, duration, a results framework with confidence intervals, and next tests.",
+      "useWhen": "Use when you want to test a subject line, CTA, send time or layout without false confidence.",
+      "triggers": [
+        "email A/B test",
+        "split test",
+        "subject line test",
+        "email optimization"
+      ],
+      "group": "Teams and tools",
+      "tags": [
+        "marketing",
+        "email",
+        "experimentation"
+      ],
+      "status": "stable",
+      "updated": "2026-12-25",
+      "evidence": "not-run",
+      "evidenceNote": "Not run. There is no recorded run on real work yet.",
+      "path": "skills/email-ab-test-designer/SKILL.md"
+    },
+    {
+      "name": "event-storm",
+      "title": "Event Storm",
+      "description": "Prepare, facilitate and capture an Event Storming workshop: a facilitation kit, a timeline of domain events, thin slices, bounded contexts and hot spots.",
+      "useWhen": "Use when you need to map a business process, break down a monolith or get business and engineering to agree on domain boundaries.",
+      "triggers": [
+        "event storming",
+        "domain events",
+        "map this process",
+        "service boundaries",
+        "bounded contexts"
+      ],
+      "group": "Engineering and quality",
+      "tags": [
+        "architecture",
+        "facilitation",
+        "domain-modeling"
+      ],
+      "status": "experimental",
+      "updated": "2026-12-25",
+      "evidence": "not-run",
+      "evidenceNote": "Not run. There is no recorded run on real work yet.",
+      "path": "skills/event-storm/SKILL.md"
+    },
+    {
+      "name": "experimentation-launch",
+      "title": "Experimentation Launch",
+      "description": "Stand up an experimentation practice from zero by chaining a maturity assessment, an operating model, a first experiment and an A/B test plan.",
+      "useWhen": "Use when a team wants to start experimenting but doesn't know where to begin.",
+      "triggers": [
+        "start experimenting",
+        "launch an experimentation practice",
+        "we don't run experiments",
+        "experimentation program"
+      ],
+      "group": "Product",
+      "tags": [
+        "experimentation",
+        "operations",
+        "setup"
+      ],
+      "status": "experimental",
+      "updated": "2026-12-24",
+      "evidence": "not-run",
+      "evidenceNote": "Not run. There is no recorded run on real work yet.",
+      "path": "skills/experimentation-launch/SKILL.md"
+    },
+    {
+      "name": "experimentation-maturity-assess",
+      "title": "Experimentation Maturity Assess",
+      "description": "Assess an organization's experimentation readiness across six dimensions, find the binding constraint and build a Crawl/Walk/Run/Fly roadmap.",
+      "useWhen": "Use when coaching a team on experimentation, onboarding an engagement, or hearing \"we should be more data-driven\" from a team that has never shipped an A/B test.",
+      "triggers": [
+        "experimentation maturity",
+        "are we ready to experiment",
+        "Crawl Walk Run Fly",
+        "experimentation flywheel"
+      ],
+      "group": "Assessments",
+      "tags": [
+        "experimentation",
+        "assessment",
+        "maturity"
+      ],
+      "status": "experimental",
+      "updated": "2026-12-24",
+      "evidence": "not-run",
+      "evidenceNote": "Not run. There is no recorded run on real work yet.",
+      "path": "skills/experimentation-maturity-assess/SKILL.md"
+    },
+    {
+      "name": "experimentation-operating-model",
+      "title": "Experimentation Operating Model",
+      "description": "Design how experimentation works at an organization: team structure, the operating model quadrant, an 8-stage experiment pipeline and a flywheel investment plan.",
+      "useWhen": "Use when an org has decided to invest in experimentation but hasn't designed who runs experiments or how decisions flow.",
+      "triggers": [
+        "experimentation operating model",
+        "experimentation center of excellence",
+        "experiment pipeline",
+        "who owns experiments"
+      ],
+      "group": "Product",
+      "tags": [
+        "experimentation",
+        "operations",
+        "frameworks"
+      ],
+      "status": "experimental",
+      "updated": "2026-12-24",
+      "evidence": "not-run",
+      "evidenceNote": "Not run. There is no recorded run on real work yet.",
+      "path": "skills/experimentation-operating-model/SKILL.md"
+    },
+    {
+      "name": "exploratory-test-charter",
+      "title": "Exploratory Test Charter",
+      "description": "Design exploratory testing sessions as structured charters with a mission, personas, a time-box, a notes table and debrief questions.",
+      "useWhen": "Use when automated tests and Gherkin AC can't cover an area and you need human judgment aimed at the highest-value risks.",
+      "triggers": [
+        "exploratory testing",
+        "test charter",
+        "session-based testing",
+        "bug bash plan"
+      ],
+      "group": "Engineering and quality",
+      "tags": [
+        "testing",
+        "exploration",
+        "quality"
+      ],
+      "status": "experimental",
+      "updated": "2026-12-24",
+      "evidence": "not-run",
+      "evidenceNote": "Not run. There is no recorded run on real work yet.",
+      "path": "skills/exploratory-test-charter/SKILL.md"
+    },
+    {
+      "name": "feedback-audit",
+      "title": "Feedback Audit",
+      "description": "Mine accumulated feedback, corrections and validated approaches to surface patterns worth embedding into your practice.",
+      "useWhen": "Use when the same mistakes keep recurring across engagements and sessions and you want working rules from them.",
+      "triggers": [
+        "feedback audit",
+        "feedback patterns",
+        "lessons learned",
+        "corrections",
+        "practice improvement",
+        "mistakes file"
+      ],
+      "group": "Assessments",
+      "tags": [
+        "product-management",
+        "feedback",
+        "assessment"
+      ],
+      "status": "stable",
+      "updated": "2026-12-24",
+      "evidence": "not-run",
+      "evidenceNote": "Not run. There is no recorded run on real work yet.",
+      "path": "skills/feedback-audit/SKILL.md"
+    },
+    {
+      "name": "feedback-reframer",
+      "title": "Feedback Reframer",
+      "description": "Turn a pile of feature requests, tickets or customer comments into 3-5 outcome themes ranked by severity, each with the underlying problem and questions to investigate.",
+      "useWhen": "Use when you have raw feedback and need to know what customers actually need.",
+      "triggers": [
+        "make sense of this feedback",
+        "what are customers really asking for",
+        "group these feature requests",
+        "analyze these support tickets"
+      ],
+      "group": "Teams and tools",
+      "tags": [
+        "product-management",
+        "feedback",
+        "synthesis"
+      ],
+      "status": "stable",
+      "updated": "2026-12-25",
+      "evidence": "not-run",
+      "evidenceNote": "Not run. There is no recorded run on real work yet.",
+      "path": "skills/feedback-reframer/SKILL.md"
+    },
+    {
+      "name": "first-14-days",
+      "title": "First 14 Days",
+      "description": "Write a day-by-day plan for the first 14 days of a fractional or consulting engagement: a value thesis, who to meet, what to deliver and the operating rhythm.",
+      "useWhen": "Use when you have signed a new engagement and need to prove value fast.",
+      "triggers": [
+        "first two weeks with a new client",
+        "fractional onboarding plan",
+        "first 14 days",
+        "how do I start this engagement"
+      ],
+      "group": "Teams and tools",
+      "tags": [
+        "consulting",
+        "onboarding",
+        "engagement"
+      ],
+      "status": "stable",
+      "updated": "2026-12-27",
+      "evidence": "not-run",
+      "evidenceNote": "Not run. There is no recorded run on real work yet.",
+      "path": "skills/first-14-days/SKILL.md"
+    },
+    {
+      "name": "github-project-setup",
+      "title": "Github Project Setup",
+      "description": "Set up a GitHub project with milestones as epics, typed and prioritized issues, a label taxonomy and a Projects v2 board, using the gh CLI.",
+      "useWhen": "Use when a team tracks product work in GitHub and needs the structure created, not described.",
+      "triggers": [
+        "set up GitHub project",
+        "GitHub milestones and issues",
+        "Projects v2 board",
+        "create GitHub issues"
+      ],
+      "group": "Teams and tools",
+      "tags": [
+        "tooling",
+        "github",
+        "project-management"
+      ],
+      "status": "experimental",
+      "updated": "2026-12-24",
+      "evidence": "not-run",
+      "evidenceNote": "Not run. There is no recorded run on real work yet.",
+      "path": "skills/github-project-setup/SKILL.md"
+    },
+    {
+      "name": "identity-permission-audit",
+      "title": "Identity Permission Audit",
+      "description": "Assess cloud identity sprawl and the gap between permissions granted and used, for least-privilege security and clean AI behavioral baselines.",
+      "useWhen": "Use when a client's cloud environment has accumulated permissions over time or their AI security tools need trustworthy baselines.",
+      "triggers": [
+        "identity audit",
+        "permission sprawl",
+        "least privilege review",
+        "IAM audit",
+        "UEBA baseline"
+      ],
+      "group": "Assessments",
+      "tags": [
+        "security",
+        "access-control",
+        "audit"
+      ],
+      "status": "experimental",
+      "updated": "2026-12-24",
+      "evidence": "not-run",
+      "evidenceNote": "Not run. There is no recorded run on real work yet.",
+      "path": "skills/identity-permission-audit/SKILL.md"
+    },
+    {
+      "name": "incident-postmortem",
+      "title": "Incident Postmortem",
+      "description": "Write a blameless postmortem for a production incident or a finished project: timeline, contributing factors, response assessment and action items with owners and dates.",
+      "useWhen": "Use when an incident is resolved and the team needs to learn from it, or a project has ended and you want its lessons written down.",
+      "triggers": [
+        "postmortem",
+        "incident review",
+        "what went wrong",
+        "lessons learned"
+      ],
+      "group": "Engineering and quality",
+      "tags": [
+        "incident-management",
+        "engineering",
+        "retrospectives"
+      ],
+      "status": "experimental",
+      "updated": "2026-12-25",
+      "evidence": "not-run",
+      "evidenceNote": "Not run. There is no recorded run on real work yet.",
+      "path": "skills/incident-postmortem/SKILL.md"
+    },
+    {
+      "name": "incident-response-plan",
+      "title": "Incident Response Plan",
+      "description": "Create a security incident response plan: severity levels, playbooks per incident type, roles, notification timelines, evidence preservation and the post-incident process.",
+      "useWhen": "Use when an organization needs a plan before an incident, or a live incident needs structure.",
+      "triggers": [
+        "incident response",
+        "security incident",
+        "breach response",
+        "containment",
+        "evidence preservation"
+      ],
+      "group": "Engineering and quality",
+      "tags": [
+        "operations",
+        "incident-management",
+        "planning"
+      ],
+      "status": "experimental",
+      "updated": "2026-12-24",
+      "evidence": "not-run",
+      "evidenceNote": "Not run. There is no recorded run on real work yet.",
+      "path": "skills/incident-response-plan/SKILL.md"
+    },
+    {
+      "name": "inclusive-research-plan",
+      "title": "Inclusive Research Plan",
+      "description": "Plan user research that includes participants with disabilities: representation targets, an accommodation checklist, recruitment sources and session adjustments.",
+      "useWhen": "Use when you are planning research and want disabled participants included from the start.",
+      "triggers": [
+        "inclusive research",
+        "recruit participants with disabilities",
+        "accessibility research",
+        "test with screen reader users"
+      ],
+      "group": "Research and design",
+      "tags": [
+        "ux-research",
+        "accessibility",
+        "inclusion"
+      ],
+      "status": "stable",
+      "updated": "2026-12-27",
+      "evidence": "not-run",
+      "evidenceNote": "Not run. There is no recorded run on real work yet.",
+      "path": "skills/inclusive-research-plan/SKILL.md"
+    },
+    {
+      "name": "integration-landscape-map",
+      "title": "Integration Landscape Map",
+      "description": "Map data flows, system dependencies and integration gaps across an ecosystem, ending in a prioritized integration roadmap.",
+      "useWhen": "Use when onboarding to a product with many integrated systems, evaluating an integration strategy, or diagnosing why data doesn't flow between tools.",
+      "triggers": [
+        "integration landscape",
+        "map our integrations",
+        "data flow map",
+        "system dependencies",
+        "integration gaps"
+      ],
+      "group": "Engineering and quality",
+      "tags": [
+        "architecture",
+        "integration",
+        "documentation"
+      ],
+      "status": "stable",
+      "updated": "2026-12-24",
+      "evidence": "not-run",
+      "evidenceNote": "Not run. There is no recorded run on real work yet.",
+      "path": "skills/integration-landscape-map/SKILL.md"
+    },
+    {
+      "name": "interaction-pattern-library",
+      "title": "Interaction Pattern Library",
+      "description": "Catalog and specify the interaction patterns a product uses (loading, feedback, disclosure, navigation), with behavior, timing, states, accessibility and a consistency report.",
+      "useWhen": "Use when designers and engineers need one reference so the same interaction behaves the same everywhere.",
+      "triggers": [
+        "interaction patterns",
+        "pattern library",
+        "loading states",
+        "inconsistent interactions"
+      ],
+      "group": "Research and design",
+      "tags": [
+        "design",
+        "patterns",
+        "documentation"
+      ],
+      "status": "stable",
+      "updated": "2026-12-25",
+      "evidence": "run-more-than-once",
+      "evidenceNote": "Run more than once (audits of two of the author's own sites, October 2026). Limit: no outside reader, and the skill was rewritten in December 2026, after these runs.",
+      "path": "skills/interaction-pattern-library/SKILL.md"
+    },
+    {
+      "name": "invisible-work-audit",
+      "title": "Invisible Work Audit",
+      "description": "Build the value case for a product ops or other operational team: an activity inventory, what breaks if the work stops, a time and dollar estimate, and a narrative for leadership.",
+      "useWhen": "Use when leaders question what an ops team does or whether to fund it.",
+      "triggers": [
+        "invisible work",
+        "justify my team",
+        "what breaks if this disappears",
+        "hidden labor",
+        "what does product ops do"
+      ],
+      "group": "Teams and tools",
+      "tags": [
+        "operations",
+        "assessment",
+        "product-ops"
+      ],
+      "status": "stable",
+      "updated": "2026-12-27",
+      "evidence": "not-run",
+      "evidenceNote": "Not run. There is no recorded run on real work yet.",
+      "path": "skills/invisible-work-audit/SKILL.md"
+    },
+    {
+      "name": "jira-project-setup",
+      "title": "Jira Project Setup",
+      "description": "Set up a Jira project with Epics, Stories, Bugs and Tasks, labels, components and an optional Confluence companion with PRD pages.",
+      "useWhen": "Use when starting a new engagement or product initiative tracked in Jira.",
+      "triggers": [
+        "set up Jira",
+        "create a Jira project",
+        "Jira epics",
+        "push stories to Jira",
+        "Confluence PRD pages"
+      ],
+      "group": "Teams and tools",
+      "tags": [
+        "tooling",
+        "jira",
+        "project-management"
+      ],
+      "status": "experimental",
+      "updated": "2026-12-24",
+      "evidence": "not-run",
+      "evidenceNote": "Not run. There is no recorded run on real work yet.",
+      "path": "skills/jira-project-setup/SKILL.md"
+    },
+    {
+      "name": "jira-triage",
+      "title": "Jira Triage",
+      "description": "Auto-categorize and route new Jira issues via Rovo, with a confidence score and a reason for every call, as a report for human review.",
+      "useWhen": "Use when a Jira backlog has uncategorized or unrouted issues and you want them classified and routed before anyone applies changes.",
+      "triggers": [
+        "Jira triage",
+        "issue routing",
+        "auto-categorize",
+        "Rovo"
+      ],
+      "group": "Teams and tools",
+      "tags": [
+        "tooling",
+        "jira",
+        "triage"
+      ],
+      "status": "experimental",
+      "updated": "2026-12-27",
+      "evidence": "not-run",
+      "evidenceNote": "Not run. There is no recorded run on real work yet.",
+      "path": "skills/jira-triage/SKILL.md"
+    },
+    {
+      "name": "journey-map",
+      "title": "Journey Map",
+      "description": "Map one persona pursuing one goal as a customer journey map, service blueprint or product experience map, grounded in research and ending in prioritized opportunities.",
+      "useWhen": "Use when you need to see where an experience breaks and what to fix first.",
+      "triggers": [
+        "journey map",
+        "customer journey",
+        "touchpoints",
+        "pain points",
+        "experience map"
+      ],
+      "group": "Research and design",
+      "tags": [
+        "ux",
+        "research",
+        "journey-mapping"
+      ],
+      "status": "stable",
+      "updated": "2026-12-25",
+      "evidence": "run-more-than-once",
+      "evidenceNote": "Run more than once (twelve of the author's own products, March to October 2026). Limit: no outside reader, and the skill was rewritten in December 2026, after these runs.",
+      "path": "skills/journey-map/SKILL.md"
+    },
+    {
+      "name": "linear-project-setup",
+      "title": "Linear Project Setup",
+      "description": "Set up a Linear project with milestones, issues, labels and cycle settings through the Linear MCP.",
+      "useWhen": "Use when starting a new engagement or product initiative that will be tracked in Linear.",
+      "triggers": [
+        "set up Linear",
+        "create a Linear project",
+        "Linear milestones",
+        "push stories to Linear",
+        "new project in Linear"
+      ],
+      "group": "Teams and tools",
+      "tags": [
+        "tooling",
+        "linear",
+        "project-management"
+      ],
+      "status": "experimental",
+      "updated": "2026-12-24",
+      "evidence": "not-run",
+      "evidenceNote": "Not run. There is no recorded run on real work yet.",
+      "path": "skills/linear-project-setup/SKILL.md"
+    },
+    {
+      "name": "measurement-maturity-assessment",
+      "title": "Measurement Maturity Assessment",
+      "description": "Assess a team's measurement maturity across four dimensions and produce a crawl/walk/run improvement roadmap.",
+      "useWhen": "Use when coaching a team on measurement, onboarding an engagement where you need to read the data culture, or when a team says it has no good metrics but can't say why.",
+      "triggers": [
+        "measurement maturity",
+        "we don't have good metrics",
+        "data culture assessment"
+      ],
+      "group": "Assessments",
+      "tags": [
+        "analytics",
+        "assessment",
+        "maturity"
+      ],
+      "status": "stable",
+      "updated": "2026-12-24",
+      "evidence": "not-run",
+      "evidenceNote": "Not run. There is no recorded run on real work yet.",
+      "path": "skills/measurement-maturity-assessment/SKILL.md"
+    },
+    {
+      "name": "migration-plan",
+      "title": "Migration Plan",
+      "description": "Plan a system migration: pick the pattern, map what could break, validate the data, and write the rollback, cutover and communication plans.",
+      "useWhen": "Use when a database, service, API or infrastructure move must happen with little risk or downtime, or a migration is already in trouble.",
+      "triggers": [
+        "migration plan",
+        "database migration",
+        "cutover plan",
+        "rollback strategy",
+        "strangler fig"
+      ],
+      "group": "Engineering and quality",
+      "tags": [
+        "engineering",
+        "planning",
+        "infrastructure"
+      ],
+      "status": "experimental",
+      "updated": "2026-12-25",
+      "evidence": "not-run",
+      "evidenceNote": "Not run. There is no recorded run on real work yet.",
+      "path": "skills/migration-plan/SKILL.md"
+    },
+    {
+      "name": "miro-review",
+      "title": "Miro Review",
+      "description": "Review a Miro board frame by frame against the latest source of truth and apply approved updates, moving items from mock to confirmed.",
+      "useWhen": "Use when engagement context has changed (kickoff, contract, discovery session, milestone) and the board must catch up.",
+      "triggers": [
+        "review the Miro board",
+        "update the board",
+        "board is out of date",
+        "mock to confirmed"
+      ],
+      "group": "Teams and tools",
+      "tags": [
+        "tooling",
+        "miro",
+        "review"
+      ],
+      "status": "experimental",
+      "updated": "2026-12-24",
+      "evidence": "not-run",
+      "evidenceNote": "Not run. There is no recorded run on real work yet.",
+      "path": "skills/miro-review/SKILL.md"
+    },
+    {
+      "name": "moscow",
+      "title": "Moscow",
+      "description": "Sort features, requirements or stories into Must Have, Should Have, Could Have and Won't Have for one release, with a reason for each, a capacity check and a scope summary to share.",
+      "useWhen": "Use when you are negotiating scope and the tradeoffs need to be explicit.",
+      "triggers": [
+        "MoSCoW",
+        "must have vs nice to have",
+        "what is in scope for this release",
+        "cut scope"
+      ],
+      "group": "Product",
+      "tags": [
+        "prioritization",
+        "product-management",
+        "frameworks"
+      ],
+      "status": "stable",
+      "updated": "2026-12-25",
+      "evidence": "not-run",
+      "evidenceNote": "Not run. There is no recorded run on real work yet.",
+      "path": "skills/moscow/SKILL.md"
+    },
+    {
+      "name": "persona-board",
+      "title": "Persona Board",
+      "description": "Simulate a panel discussion with a loaded set of persona files, in panel, deep-dive or consensus mode.",
+      "useWhen": "Use when you want to pressure-test a product decision, site design, messaging, pricing or channel strategy against your personas.",
+      "triggers": [
+        "ask the board",
+        "persona panel",
+        "what would the personas think",
+        "where do the personas agree"
+      ],
+      "group": "Research and design",
+      "tags": [
+        "design",
+        "personas",
+        "visualization"
+      ],
+      "status": "experimental",
+      "updated": "2026-12-27",
+      "evidence": "not-run",
+      "evidenceNote": "Not run. There is no recorded run on real work yet.",
+      "path": "skills/persona-board/SKILL.md"
+    },
+    {
+      "name": "pinning-tests",
+      "title": "Pinning Tests",
+      "description": "Write pinning (characterization) tests that lock legacy code's current behavior, bugs included, before you change it.",
+      "useWhen": "Use when you must modify existing code that has no tests.",
+      "triggers": [
+        "pinning tests",
+        "legacy safety net",
+        "behavior lock",
+        "characterization tests"
+      ],
+      "group": "Engineering and quality",
+      "tags": [
+        "testing",
+        "legacy-code",
+        "engineering"
+      ],
+      "status": "stable",
+      "updated": "2026-12-24",
+      "evidence": "not-run",
+      "evidenceNote": "Not run. There is no recorded run on real work yet.",
+      "path": "skills/pinning-tests/SKILL.md"
+    },
+    {
+      "name": "production-testing",
+      "title": "Production Testing",
+      "description": "Create a post-launch production testing plan: smoke tests, regression checks, performance thresholds, edge case monitoring and a rollout decision point.",
+      "useWhen": "Use when a feature is live and the team must verify it works with real users, real data and real load.",
+      "triggers": [
+        "production testing plan",
+        "post-launch verification",
+        "smoke tests after deploy",
+        "is the release healthy"
+      ],
+      "group": "Engineering and quality",
+      "tags": [
+        "testing",
+        "engineering",
+        "operations"
+      ],
+      "status": "experimental",
+      "updated": "2026-12-24",
+      "evidence": "not-run",
+      "evidenceNote": "Not run. There is no recorded run on real work yet.",
+      "path": "skills/production-testing/SKILL.md"
+    },
+    {
+      "name": "project-setup",
+      "title": "Project Setup",
+      "description": "Detect which PM tool the team uses, delegate project setup to the matching skill, and register the project in a cross-engagement registry.",
+      "useWhen": "Use when starting a new engagement or product initiative and you need the project set up and findable.",
+      "triggers": [
+        "set up the project",
+        "new engagement setup",
+        "project registry",
+        "which PM tool"
+      ],
+      "group": "Teams and tools",
+      "tags": [
+        "tooling",
+        "project-management",
+        "setup"
+      ],
+      "status": "experimental",
+      "updated": "2026-12-24",
+      "evidence": "not-run",
+      "evidenceNote": "Not run. There is no recorded run on real work yet.",
+      "path": "skills/project-setup/SKILL.md"
+    },
+    {
+      "name": "qa-maturity-assessment",
+      "title": "Qa Maturity Assessment",
+      "description": "Assess a team's quality assurance maturity across 6 dimensions, from acceptance criteria to quality culture, scored on what the team actually does.",
+      "useWhen": "Use when you need to know where a team stands on quality and which improvement matters most.",
+      "triggers": [
+        "QA maturity",
+        "assess our testing",
+        "quality maturity assessment",
+        "how mature is our QA"
+      ],
+      "group": "Assessments",
+      "tags": [
+        "quality",
+        "assessment",
+        "maturity"
+      ],
+      "status": "experimental",
+      "updated": "2026-12-24",
+      "evidence": "not-run",
+      "evidenceNote": "Not run. There is no recorded run on real work yet.",
+      "path": "skills/qa-maturity-assessment/SKILL.md"
+    },
+    {
+      "name": "quality-coaching-plan",
+      "title": "Quality Coaching Plan",
+      "description": "Build a phased coaching plan that moves a team from Gherkin AC to test design, TDD and CI/CD, with measurable exit criteria per phase.",
+      "useWhen": "Use when you have a QA maturity assessment, or a gut sense of where a team struggles, and need an improvement roadmap.",
+      "triggers": [
+        "quality coaching plan",
+        "QA improvement roadmap",
+        "coach the team on testing",
+        "quality uplift plan"
+      ],
+      "group": "Teams and tools",
+      "tags": [
+        "coaching",
+        "quality",
+        "engineering"
+      ],
+      "status": "experimental",
+      "updated": "2026-12-24",
+      "evidence": "not-run",
+      "evidenceNote": "Not run. There is no recorded run on real work yet.",
+      "path": "skills/quality-coaching-plan/SKILL.md"
+    },
+    {
+      "name": "quality-dashboard",
+      "title": "Quality Dashboard",
+      "description": "Design a team quality metrics dashboard: pick the metrics that fit the team's pain points, lay out the views and set alert thresholds, as a spec any tool can implement.",
+      "useWhen": "Use when a team needs visibility into its quality health.",
+      "triggers": [
+        "quality dashboard",
+        "quality metrics",
+        "escaped defect tracking",
+        "test health dashboard",
+        "QA metrics"
+      ],
+      "group": "Engineering and quality",
+      "tags": [
+        "quality",
+        "metrics",
+        "dashboard"
+      ],
+      "status": "experimental",
+      "updated": "2026-12-24",
+      "evidence": "not-run",
+      "evidenceNote": "Not run. There is no recorded run on real work yet.",
+      "path": "skills/quality-dashboard/SKILL.md"
+    },
+    {
+      "name": "regression-scope",
+      "title": "Regression Scope",
+      "description": "Define regression test scope for a release: map changed code to the Gherkin scenarios at risk, choose full, targeted or smoke-only, and write a scope document the team can execute.",
+      "useWhen": "Use when preparing a release and deciding what to regression test.",
+      "triggers": [
+        "regression scope",
+        "what should we regression test",
+        "targeted regression",
+        "release testing scope"
+      ],
+      "group": "Engineering and quality",
+      "tags": [
+        "testing",
+        "engineering",
+        "release"
+      ],
+      "status": "experimental",
+      "updated": "2026-12-24",
+      "evidence": "not-run",
+      "evidenceNote": "Not run. There is no recorded run on real work yet.",
+      "path": "skills/regression-scope/SKILL.md"
+    },
+    {
+      "name": "research-repository",
+      "title": "Research Repository",
+      "description": "Design a research insight repository as a blueprint for your own tool: taxonomy, nugget format, connection rules, governance and an adoption diagnosis.",
+      "useWhen": "Use when research findings die in slide decks and the team wants them reusable across projects.",
+      "triggers": [
+        "research repository",
+        "insight repository",
+        "where do we keep research findings",
+        "research taxonomy"
+      ],
+      "group": "Research and design",
+      "tags": [
+        "research",
+        "knowledge-management",
+        "documentation"
+      ],
+      "status": "stable",
+      "updated": "2026-12-25",
+      "evidence": "not-run",
+      "evidenceNote": "Not run. There is no recorded run on real work yet.",
+      "path": "skills/research-repository/SKILL.md"
+    },
+    {
+      "name": "rice-score",
+      "title": "Rice Score",
+      "description": "Rank features, initiatives or backlog items with RICE (Reach, Impact, Confidence, Effort) in a table that shows the math and the reason behind every score.",
+      "useWhen": "Use when items compete for one roadmap and stakeholders need to see how the order was reached.",
+      "triggers": [
+        "RICE score",
+        "prioritize features",
+        "rank the backlog",
+        "which feature first"
+      ],
+      "group": "Product",
+      "tags": [
+        "prioritization",
+        "product-management",
+        "frameworks"
+      ],
+      "status": "stable",
+      "updated": "2026-12-25",
+      "evidence": "run-more-than-once",
+      "evidenceNote": "Run more than once (nine of the author's own products, March to June 2026). Limit: no outside reader, and the skill was rewritten in December 2026, after these runs.",
+      "path": "skills/rice-score/SKILL.md"
+    },
+    {
+      "name": "rovo-search",
+      "title": "Rovo Search",
+      "description": "Run one natural-language search across Jira, Confluence, Slack and connected sources, and return a ranked, source-linked answer.",
+      "useWhen": "Use when the information you need spans several Atlassian tools: project status, decision history, or who worked on what.",
+      "triggers": [
+        "Rovo",
+        "cross-tool search",
+        "Atlassian search",
+        "unified search",
+        "search Jira and Confluence"
+      ],
+      "group": "Teams and tools",
+      "tags": [
+        "tooling",
+        "atlassian",
+        "search"
+      ],
+      "status": "experimental",
+      "updated": "2026-12-27",
+      "evidence": "not-run",
+      "evidenceNote": "Not run. There is no recorded run on real work yet.",
+      "path": "skills/rovo-search/SKILL.md"
+    },
+    {
+      "name": "screener-design",
+      "title": "Screener Design",
+      "description": "Write a participant screening survey with qualifying questions, a qualification matrix, a recruitment plan and an outreach message.",
+      "useWhen": "Use when you need the right people for interviews, usability tests, diary studies or concept tests.",
+      "triggers": [
+        "screener",
+        "recruit participants",
+        "screening questions",
+        "who should we talk to"
+      ],
+      "group": "Research and design",
+      "tags": [
+        "research",
+        "recruiting",
+        "methodology"
+      ],
+      "status": "stable",
+      "updated": "2026-12-25",
+      "evidence": "not-run",
+      "evidenceNote": "Not run. There is no recorded run on real work yet.",
+      "path": "skills/screener-design/SKILL.md"
+    },
+    {
+      "name": "service-blueprint-design",
+      "title": "Service Blueprint Design",
+      "description": "Map a service end to end in five layers, from what the customer sees to the systems behind it, with a failure-point table, service metrics and prioritized fixes.",
+      "useWhen": "Use when backstage handoffs, approvals or systems are breaking what the customer experiences.",
+      "triggers": [
+        "service blueprint",
+        "front stage and backstage",
+        "map the service end to end",
+        "where does the service break"
+      ],
+      "group": "Research and design",
+      "tags": [
+        "service-design",
+        "ux",
+        "operations"
+      ],
+      "status": "stable",
+      "updated": "2026-12-25",
+      "evidence": "not-run",
+      "evidenceNote": "Not run. There is no recorded run on real work yet.",
+      "path": "skills/service-blueprint-design/SKILL.md"
+    },
+    {
+      "name": "sla-design",
+      "title": "Sla Design",
+      "description": "Design an SLA framework for a service: tiers, the SLIs that matter, targets with the cost of nines, measurement methodology and governance.",
+      "useWhen": "Use when an internal platform, customer-facing product or vendor contract needs SLAs with targets you can measure and enforce.",
+      "triggers": [
+        "SLA",
+        "service level agreement",
+        "SLO",
+        "SLI",
+        "availability target",
+        "uptime"
+      ],
+      "group": "Engineering and quality",
+      "tags": [
+        "operations",
+        "service-level",
+        "engineering"
+      ],
+      "status": "experimental",
+      "updated": "2026-12-24",
+      "evidence": "not-run",
+      "evidenceNote": "Not run. There is no recorded run on real work yet.",
+      "path": "skills/sla-design/SKILL.md"
+    },
+    {
+      "name": "slack-app-plan",
+      "title": "Slack App Plan",
+      "description": "Plan a Slack integration from desired outcome to implementation path: pick one approach (webhook, Workflow Builder, Bolt, MCP server or slash command), with scopes, steps and starter code.",
+      "useWhen": "Use when someone wants Slack functionality and needs the right approach.",
+      "triggers": [
+        "Slack bot",
+        "Slack app",
+        "webhook",
+        "Bolt",
+        "slash command"
+      ],
+      "group": "Teams and tools",
+      "tags": [
+        "engineering",
+        "integration",
+        "slack"
+      ],
+      "status": "stable",
+      "updated": "2026-12-27",
+      "evidence": "not-run",
+      "evidenceNote": "Not run. There is no recorded run on real work yet.",
+      "path": "skills/slack-app-plan/SKILL.md"
+    },
+    {
+      "name": "snap-document",
+      "title": "Snap Document",
+      "description": "Document each bounded context in six categories (APIs, data, external systems and UI, pub/sub events, stories, risks), find the gaps between contexts and build one backlog.",
+      "useWhen": "Use when you have a Boris model or identified bounded contexts and need an implementation plan.",
+      "triggers": [
+        "SNAP",
+        "bounded context docs",
+        "API docs",
+        "integration map"
+      ],
+      "group": "Engineering and quality",
+      "tags": [
+        "documentation",
+        "capture",
+        "quick-reference"
+      ],
+      "status": "experimental",
+      "updated": "2026-12-24",
+      "evidence": "not-run",
+      "evidenceNote": "Not run. There is no recorded run on real work yet.",
+      "path": "skills/snap-document/SKILL.md"
+    },
+    {
+      "name": "sprint-report",
+      "title": "Sprint Report",
+      "description": "Generate a one-page iteration report for stakeholders: what shipped, what carried over and why, what you learned, what's next and what you need, from your tracker and notes or from git commits and merged PRs.",
+      "useWhen": "Use when an iteration just ended and leadership or the wider team needs to hear what happened.",
+      "triggers": [
+        "sprint report",
+        "iteration summary",
+        "carry-over",
+        "end of sprint update",
+        "sprint summary from commits",
+        "commit-based reporting"
+      ],
+      "group": "Product",
+      "tags": [
+        "engineering",
+        "reporting",
+        "git"
+      ],
+      "status": "stable",
+      "updated": "2026-12-25",
+      "evidence": "not-run",
+      "evidenceNote": "Not run. There is no recorded run on real work yet.",
+      "path": "skills/sprint-report/SKILL.md"
+    },
+    {
+      "name": "sprint-status-rovo",
+      "title": "Sprint Status Rovo",
+      "description": "Aggregate one sprint or project status from Jira, Confluence and connected sources like Slack, with blockers, decisions and recommended actions.",
+      "useWhen": "Use when you need a unified status without checking each tool by hand.",
+      "triggers": [
+        "sprint status",
+        "Rovo aggregation",
+        "cross-tool status",
+        "where is the sprint at"
+      ],
+      "group": "Teams and tools",
+      "tags": [
+        "tooling",
+        "atlassian",
+        "reporting"
+      ],
+      "status": "experimental",
+      "updated": "2026-12-27",
+      "evidence": "not-run",
+      "evidenceNote": "Not run. There is no recorded run on real work yet.",
+      "path": "skills/sprint-status-rovo/SKILL.md"
+    },
+    {
+      "name": "statistical-test-selector",
+      "title": "Statistical Test Selector",
+      "description": "Choose the right statistical test, check its assumptions, size the sample and interpret results correctly.",
+      "useWhen": "Use when a team needs a data-informed decision and isn't sure which method to apply: comparing variants, checking a metric after launch, or testing a segment difference.",
+      "triggers": [
+        "statistical test",
+        "p-value",
+        "confidence interval",
+        "effect size",
+        "power analysis"
+      ],
+      "group": "Product",
+      "tags": [
+        "research",
+        "statistics",
+        "methodology"
+      ],
+      "status": "experimental",
+      "updated": "2026-12-24",
+      "evidence": "not-run",
+      "evidenceNote": "Not run. There is no recorded run on real work yet.",
+      "path": "skills/statistical-test-selector/SKILL.md"
+    },
+    {
+      "name": "strategy-bar-raiser",
+      "title": "Strategy Bar Raiser",
+      "description": "Challenge a set of product strategy documents: test the assumptions, benchmark against the best products in the market, check the documents agree, and give a verdict with fixes.",
+      "useWhen": "Use when a round of strategy work is done and you want it stress-tested before prioritizing or building.",
+      "triggers": [
+        "stress-test my strategy",
+        "poke holes in this strategy",
+        "is this strategy ready"
+      ],
+      "group": "Assessments",
+      "tags": [
+        "strategy",
+        "quality",
+        "review"
+      ],
+      "status": "stable",
+      "updated": "2026-12-27",
+      "evidence": "run-more-than-once",
+      "evidenceNote": "Run more than once (seven of the author's own products, March to June 2026). Limit: no outside reader, and the skill was rewritten in December 2026, after these runs.",
+      "path": "skills/strategy-bar-raiser/SKILL.md"
+    },
+    {
+      "name": "survey-design",
+      "title": "Survey Design",
+      "description": "Design a survey from objectives to analysis plan: question flow, scales, a bias check, a distribution and sample plan and an analysis approach.",
+      "useWhen": "Use when you need \"how many\" or \"how much\" from a larger sample, not \"why\".",
+      "triggers": [
+        "survey",
+        "questionnaire",
+        "survey questions",
+        "how many responses do I need"
+      ],
+      "group": "Research and design",
+      "tags": [
+        "research",
+        "ux",
+        "methodology"
+      ],
+      "status": "stable",
+      "updated": "2026-12-25",
+      "evidence": "not-run",
+      "evidenceNote": "Not run. There is no recorded run on real work yet.",
+      "path": "skills/survey-design/SKILL.md"
+    },
+    {
+      "name": "synesthesia",
+      "title": "Synesthesia",
+      "description": "Cross-modal diagnostic review that maps code into sensory models (color, sound, shape, texture) to surface hidden architectural issues, then translates them back into engineering action.",
+      "useWhen": "Use when you want a fresh read on a codebase, bug or system.",
+      "triggers": [
+        "synesthesia",
+        "what does this code feel like",
+        "make it lighter",
+        "cross-modal review",
+        "feel of code"
+      ],
+      "group": "Engineering and quality",
+      "tags": [
+        "diagnostics",
+        "engineering",
+        "architecture",
+        "review"
+      ],
+      "status": "experimental",
+      "updated": "2026-12-24",
+      "evidence": "not-run",
+      "evidenceNote": "Not run. There is no recorded run on real work yet.",
+      "path": "skills/synesthesia/SKILL.md"
+    },
+    {
+      "name": "system-diagram",
+      "title": "System Diagram",
+      "description": "Generate a high-level architecture or system diagram in Mermaid from a codebase, RFC, transcript or existing diagram, with optional FigJam, Miro, PDF or Gamma export.",
+      "useWhen": "Use when a team needs a shared visual of how a system fits together.",
+      "triggers": [
+        "architecture diagram",
+        "system overview",
+        "C4",
+        "component diagram"
+      ],
+      "group": "Engineering and quality",
+      "tags": [
+        "architecture",
+        "documentation",
+        "engineering"
+      ],
+      "status": "experimental",
+      "updated": "2026-12-24",
+      "evidence": "not-run",
+      "evidenceNote": "Not run. There is no recorded run on real work yet.",
+      "path": "skills/system-diagram/SKILL.md"
+    },
+    {
+      "name": "tdd-implement",
+      "title": "Tdd Implement",
+      "description": "Write the minimum implementation that makes existing failing tests pass, without touching the tests.",
+      "useWhen": "Use when you have a red test suite and need the Green step of Red-Green-Refactor.",
+      "triggers": [
+        "implement for tests",
+        "make tests pass",
+        "TDD implement",
+        "green step"
+      ],
+      "group": "Engineering and quality",
+      "tags": [
+        "tdd",
+        "testing",
+        "engineering"
+      ],
+      "status": "stable",
+      "updated": "2026-12-24",
+      "evidence": "not-run",
+      "evidenceNote": "Not run. There is no recorded run on real work yet.",
+      "path": "skills/tdd-implement/SKILL.md"
+    },
+    {
+      "name": "tdd-refactor",
+      "title": "Tdd Refactor",
+      "description": "Plan and apply a safe refactor of passing code in small steps, running the tests after every one.",
+      "useWhen": "Use when tests are green and you want to remove duplication, rename, simplify or extract without changing behavior.",
+      "triggers": [
+        "safe refactor",
+        "improve code safely",
+        "cleanup plan",
+        "refactor step"
+      ],
+      "group": "Engineering and quality",
+      "tags": [
+        "tdd",
+        "refactoring",
+        "engineering"
+      ],
+      "status": "stable",
+      "updated": "2026-12-24",
+      "evidence": "not-run",
+      "evidenceNote": "Not run. There is no recorded run on real work yet.",
+      "path": "skills/tdd-refactor/SKILL.md"
+    },
+    {
+      "name": "tdd-tests",
+      "title": "Tdd Tests",
+      "description": "Generate failing tests from a story's Gherkin acceptance criteria, expanded with BVA, ECP and decision tables, and wired as guardrails for a coding agent.",
+      "useWhen": "Use when you have AC and want tests before any implementation code.",
+      "triggers": [
+        "write tests first",
+        "TDD tests",
+        "failing tests",
+        "tests from acceptance criteria"
+      ],
+      "group": "Engineering and quality",
+      "tags": [
+        "tdd",
+        "testing",
+        "engineering"
+      ],
+      "status": "stable",
+      "updated": "2026-12-24",
+      "evidence": "not-run",
+      "evidenceNote": "Not run. There is no recorded run on real work yet.",
+      "path": "skills/tdd-tests/SKILL.md"
+    },
+    {
+      "name": "tech-debt-assessment",
+      "title": "Tech Debt Assessment",
+      "description": "Assess, categorize and prioritize technical debt with a remediation roadmap, investment framing and a stakeholder summary.",
+      "useWhen": "Use when a team knows debt exists but can't say what it is, how bad it is or what to fix first, or must make the case for debt work.",
+      "triggers": [
+        "tech debt",
+        "technical debt",
+        "debt assessment",
+        "remediation roadmap",
+        "Fowler quadrant"
+      ],
+      "group": "Engineering and quality",
+      "tags": [
+        "engineering",
+        "assessment",
+        "technical-debt"
+      ],
+      "status": "experimental",
+      "updated": "2026-12-24",
+      "evidence": "not-run",
+      "evidenceNote": "Not run. There is no recorded run on real work yet.",
+      "path": "skills/tech-debt-assessment/SKILL.md"
+    },
+    {
+      "name": "technology-roadmap",
+      "title": "Technology Roadmap",
+      "description": "Plan a 6-18 month technology roadmap that ties infrastructure, platform and tooling investments to business goals, with a sunset plan and a one-page executive summary.",
+      "useWhen": "Use when an engineering leader is planning technology investments or presenting tech strategy to the board.",
+      "triggers": [
+        "technology roadmap",
+        "tech strategy",
+        "infrastructure planning",
+        "what should engineering invest in"
+      ],
+      "group": "Engineering and quality",
+      "tags": [
+        "engineering",
+        "strategy",
+        "planning"
+      ],
+      "status": "experimental",
+      "updated": "2026-12-25",
+      "evidence": "run-more-than-once",
+      "evidenceNote": "Run more than once (four of the author's own sites, October 2026). Limit: every site has one maintainer, so the skill is untested on an engineering organisation. It was also rewritten after these runs.",
+      "path": "skills/technology-roadmap/SKILL.md"
+    },
+    {
+      "name": "telemetry-readiness-audit",
+      "title": "Telemetry Readiness Audit",
+      "description": "Audit whether a client's logging, tagging and metadata can feed an AI-powered security or analytics tool, before they buy it.",
+      "useWhen": "Use when a client is evaluating UEBA, anomaly detection or AI analytics and nobody has checked the telemetry foundation.",
+      "triggers": [
+        "telemetry readiness",
+        "are our logs ready for AI",
+        "UEBA readiness",
+        "log and tag audit"
+      ],
+      "group": "Engineering and quality",
+      "tags": [
+        "engineering",
+        "observability",
+        "audit"
+      ],
+      "status": "experimental",
+      "updated": "2026-12-24",
+      "evidence": "not-run",
+      "evidenceNote": "Not run. There is no recorded run on real work yet.",
+      "path": "skills/telemetry-readiness-audit/SKILL.md"
+    },
+    {
+      "name": "test-case-design",
+      "title": "Test Case Design",
+      "description": "Expand Gherkin acceptance criteria with boundary value analysis, equivalence partitioning and decision tables, so gaps show up before anyone writes a test.",
+      "useWhen": "Use when a story has AC and you want a systematic edge-case pass.",
+      "triggers": [
+        "expand the AC",
+        "boundary value analysis",
+        "equivalence partitioning",
+        "decision table",
+        "what about edge cases"
+      ],
+      "group": "Engineering and quality",
+      "tags": [
+        "testing",
+        "engineering",
+        "quality"
+      ],
+      "status": "experimental",
+      "updated": "2026-12-24",
+      "evidence": "not-run",
+      "evidenceNote": "Not run. There is no recorded run on real work yet.",
+      "path": "skills/test-case-design/SKILL.md"
+    },
+    {
+      "name": "test-coverage-audit",
+      "title": "Test Coverage Audit",
+      "description": "Map every Gherkin acceptance criterion in a set of stories against the existing test suite, find the gaps and rank them by risk.",
+      "useWhen": "Use when you need to know what is untested and how dangerous that is, not a code coverage percentage.",
+      "triggers": [
+        "test coverage audit",
+        "which AC are untested",
+        "AC to test traceability",
+        "coverage gaps"
+      ],
+      "group": "Engineering and quality",
+      "tags": [
+        "testing",
+        "engineering",
+        "quality"
+      ],
+      "status": "experimental",
+      "updated": "2026-12-24",
+      "evidence": "not-run",
+      "evidenceNote": "Not run. There is no recorded run on real work yet.",
+      "path": "skills/test-coverage-audit/SKILL.md"
+    },
+    {
+      "name": "test-health-report",
+      "title": "Test Health Report",
+      "description": "Produce a periodic test suite health report: AC-to-test traceability, pass rate, flaky tests, execution time and escaped defects, with trends and recommendations.",
+      "useWhen": "Use when a team reviews quality in a retro or sprint review and wants to see whether it is improving.",
+      "triggers": [
+        "test health report",
+        "flaky tests report",
+        "test suite health",
+        "escaped defects review"
+      ],
+      "group": "Engineering and quality",
+      "tags": [
+        "testing",
+        "engineering",
+        "quality"
+      ],
+      "status": "experimental",
+      "updated": "2026-12-24",
+      "evidence": "not-run",
+      "evidenceNote": "Not run. There is no recorded run on real work yet.",
+      "path": "skills/test-health-report/SKILL.md"
+    },
+    {
+      "name": "test-strategy",
+      "title": "Test Strategy",
+      "description": "Write a one-page, multi-layer test strategy for a product or feature area: which acceptance criteria get tested at which level, automation priorities, coverage targets and owners.",
+      "useWhen": "Use when a team needs a deliberate testing approach for a new project or feature area.",
+      "triggers": [
+        "test strategy",
+        "testing approach",
+        "test pyramid",
+        "what should we automate"
+      ],
+      "group": "Engineering and quality",
+      "tags": [
+        "testing",
+        "engineering",
+        "planning"
+      ],
+      "status": "experimental",
+      "updated": "2026-12-24",
+      "evidence": "not-run",
+      "evidenceNote": "Not run. There is no recorded run on real work yet.",
+      "path": "skills/test-strategy/SKILL.md"
+    },
+    {
+      "name": "training-retro",
+      "title": "Training Retro",
+      "description": "Run a 15-minute end-of-day retro during a multi-day training, workshop or boot camp and turn it into tomorrow's curriculum changes.",
+      "useWhen": "Use when you are a trainer mid-course and need to adjust pace and exercises, not review team delivery.",
+      "triggers": [
+        "training retro",
+        "end of day retro",
+        "workshop feedback",
+        "boot camp daily retro"
+      ],
+      "group": "Teams and tools",
+      "tags": [
+        "facilitation",
+        "retrospectives",
+        "training"
+      ],
+      "status": "experimental",
+      "updated": "2026-12-27",
+      "evidence": "not-run",
+      "evidenceNote": "Not run. There is no recorded run on real work yet.",
+      "path": "skills/training-retro/SKILL.md"
+    },
+    {
+      "name": "usability-findings",
+      "title": "Usability Findings",
+      "description": "Synthesize usability test sessions into task success metrics, severity-scored findings, patterns and a stakeholder-ready summary.",
+      "useWhen": "Use when moderated or unmoderated sessions are done and the raw observations need to become findings the team can act on.",
+      "triggers": [
+        "usability findings",
+        "usability test results",
+        "synthesize user testing notes",
+        "task success"
+      ],
+      "group": "Research and design",
+      "tags": [
+        "ux-research",
+        "synthesis",
+        "findings"
+      ],
+      "status": "stable",
+      "updated": "2026-12-25",
+      "evidence": "not-run",
+      "evidenceNote": "Not run. There is no recorded run on real work yet.",
+      "path": "skills/usability-findings/SKILL.md"
+    },
+    {
+      "name": "usability-test-plan",
+      "title": "Usability Test Plan",
+      "description": "Design a usability test from objectives to moderator guide: success metrics, task scenarios, moderator and observer guides, logistics and an analysis plan.",
+      "useWhen": "Use when you have a prototype, design or live product and need to plan an evaluative test.",
+      "triggers": [
+        "usability test",
+        "task scenarios",
+        "moderator guide",
+        "test plan for this prototype"
+      ],
+      "group": "Research and design",
+      "tags": [
+        "ux-research",
+        "testing",
+        "methodology"
+      ],
+      "status": "stable",
+      "updated": "2026-12-25",
+      "evidence": "not-run",
+      "evidenceNote": "Not run. There is no recorded run on real work yet.",
+      "path": "skills/usability-test-plan/SKILL.md"
+    },
+    {
+      "name": "vendor-security-assessment",
+      "title": "Vendor Security Assessment",
+      "description": "Assess a vendor's security posture with a risk-proportional questionnaire, pass/fail scoring, Red, Yellow or Green ratings, a recommendation and contract security clauses.",
+      "useWhen": "Use when vetting a vendor before signing, at periodic review, or after it discloses an incident.",
+      "triggers": [
+        "vendor security",
+        "third-party risk",
+        "security questionnaire",
+        "vendor due diligence"
+      ],
+      "group": "Assessments",
+      "tags": [
+        "security",
+        "vendor-management",
+        "assessment"
+      ],
+      "status": "experimental",
+      "updated": "2026-12-24",
+      "evidence": "not-run",
+      "evidenceNote": "Not run. There is no recorded run on real work yet.",
+      "path": "skills/vendor-security-assessment/SKILL.md"
+    },
+    {
+      "name": "vibe-coding-stack",
+      "title": "Vibe Coding Stack",
+      "description": "Recommend a vibe coding tool stack for a build: one primary AI-first coding or app-building tool, supporting tools, first steps and a graduation path.",
+      "useWhen": "Use when a client, founder or teammate asks what to build with.",
+      "triggers": [
+        "what should I use to build this",
+        "vibe coding stack",
+        "Lovable or Cursor",
+        "which AI app builder"
+      ],
+      "group": "Engineering and quality",
+      "tags": [
+        "engineering",
+        "tooling",
+        "ai"
+      ],
+      "status": "experimental",
+      "updated": "2026-12-24",
+      "evidence": "not-run",
+      "evidenceNote": "Not run. There is no recorded run on real work yet.",
+      "path": "skills/vibe-coding-stack/SKILL.md"
+    },
+    {
+      "name": "weekly-digest",
+      "title": "Weekly Digest",
+      "description": "Generate a multi-workstream weekly rollup a leader can scan in under 3 minutes: decisions needed, a 30-second summary, workstream status and cross-cutting themes.",
+      "useWhen": "Use when you oversee several parallel workstreams and leadership needs one digest.",
+      "triggers": [
+        "weekly digest",
+        "leadership rollup",
+        "multi-workstream summary",
+        "status digest"
+      ],
+      "group": "Teams and tools",
+      "tags": [
+        "reporting",
+        "communication",
+        "stakeholders"
+      ],
+      "status": "experimental",
+      "updated": "2026-12-27",
+      "evidence": "not-run",
+      "evidenceNote": "Not run. There is no recorded run on real work yet.",
+      "path": "skills/weekly-digest/SKILL.md"
+    },
+    {
+      "name": "white-space-analysis",
+      "title": "White Space Analysis",
+      "description": "Identify invisible queue time between active work steps in multi-handoff processes, with a white-space ratio, a heat map and prioritized fixes.",
+      "useWhen": "Use when a process takes far longer end to end than anyone actually works on it.",
+      "triggers": [
+        "white space analysis",
+        "where does the time go",
+        "queue time between handoffs",
+        "why does this take so long"
+      ],
+      "group": "Assessments",
+      "tags": [
+        "strategy",
+        "market-analysis",
+        "opportunities"
+      ],
+      "status": "experimental",
+      "updated": "2026-12-24",
+      "evidence": "not-run",
+      "evidenceNote": "Not run. There is no recorded run on real work yet.",
+      "path": "skills/white-space-analysis/SKILL.md"
+    }
+  ]
+}
